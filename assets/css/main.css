@@ -1,0 +1,19 @@
+body{
+    background-color:  #E9ECEF;
+}
+.container{
+    text-align: center;
+    border-bottom: 1px solid rgb(196, 190, 190);
+}
+.container h1{
+    color: rgb(173, 10, 10);
+}
+.list{
+    width: 300px;
+    height: 500px;
+    margin-left: 45%;
+}
+.card-group{
+    padding: 10px;
+    gap: 20px;
+}
